@@ -1,3 +1,9 @@
+## [1.0.20]
+
+### Update
+
+- Add new partner-provider [BetterStackHQ/betterstack](https://github.com/BetterStackHQ/terraform-provider-betterstack)
+
 ## [1.0.19]
 
 ### Update
