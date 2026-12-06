@@ -1,3 +1,10 @@
+## [1.0.21]
+
+### Update
+
+- Add new partner-provider [openai/openai](https://github.com/openai/terraform-provider-openai)
+- Add new partner-provider [strettch-cloud/strettchcloud](https://github.com/strettch-cloud/terraform-provider-strettchcloud)
+
 ## [1.0.20]
 
 ### Update
