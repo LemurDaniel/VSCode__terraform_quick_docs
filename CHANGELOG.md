@@ -1,3 +1,9 @@
+## [1.0.22]
+
+### Update
+
+- Security: dependency updates via `npm audit fix --force`
+
 ## [1.0.21]
 
 ### Update
