@@ -1,3 +1,9 @@
+## [1.0.22]
+
+### Update
+
+- Deleted partner-provider [openai/openai](https://github.com/openai/terraform-provider-openai)
+
 ## [1.0.21]
 
 ### Update
