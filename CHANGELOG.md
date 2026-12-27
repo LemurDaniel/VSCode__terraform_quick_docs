@@ -1,3 +1,10 @@
+## [1.0.23]
+
+### Update
+
+- Add new partner-provider [vmware/ssp](https://github.com/vmware/terraform-provider-ssp)
+- Add new partner-provider [vmware/sspi](https://github.com/vmware/terraform-provider-sspi)
+
 ## [1.0.22]
 
 ### Update
